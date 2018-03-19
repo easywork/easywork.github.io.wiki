@@ -8,11 +8,13 @@
 
 
 ## Project Overview
-aaaaaa
+**Technical Links:**
+* 10 Software Architectures [link](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
+* 5 Software Architectures [link](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
+* The different between J2EE and Spring framework [link](https://www.quora.com/What-is-the-difference-between-J2EE-and-Spring)
 - - -
 
 ## References 
-
 **Technical Links:**
 * 10 Software Architectures [link](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
 * 5 Software Architectures [link](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
