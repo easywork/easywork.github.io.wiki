@@ -6,10 +6,11 @@
 <!-- toc -->
 - - -
 
-## Project Overview <a name="Project Overview"></a>
+## Project Overview 
 - - -
 
-## References <a name="References"></a>
+## References 
+
 **Technical Links:**
 * 10 Software Architectures [link](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
 * 5 Software Architectures [link](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
