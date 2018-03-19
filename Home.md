@@ -5,7 +5,7 @@
 4. [Test Platform](#Test Platform)
 
 ## Project Overview
-
+- - -
 ## References
 * Technical Links:
 -- 10 Software Architectures[link](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
@@ -20,7 +20,8 @@
 -- Building Java Enterprise Applications
 -- Java Enterprise in a Nutshell, 
 -- Just Spring
-
+- - -
 ## Project Tools
-
+- - -
 ## Test Platform
+- - -
