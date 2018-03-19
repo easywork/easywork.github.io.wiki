@@ -8,7 +8,7 @@
 
 
 ## Project Overview
-aa
+ We will build a web based application.  The product requirement will be updated accordingly. We apply scrum to develop this application.
 - - -
 
 ## References 
