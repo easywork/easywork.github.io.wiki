@@ -25,7 +25,8 @@
 * The cloud native application
 * Building Java Enterprise Applications
 * Java Enterprise in a Nutshell, 
-* Just Spring
+* Spring in Action
+... \- Understand Dependency Injection ..  
 - - -
 
 ## Project Tools
