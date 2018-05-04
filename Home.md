@@ -26,7 +26,7 @@
 * Building Java Enterprise Applications
 * Java Enterprise in a Nutshell, 
 * Spring in Action  
-... \- Understand Dependency Injection ..  
+\- Understand Dependency Injection  
 - - -
 
 ## Project Tools
